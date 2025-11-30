@@ -1,0 +1,5 @@
+{
+  "name": "KiratamaERP",
+  "description": "A futuristic, glassmorphism-styled Enterprise Resource Planning system for MSMEs. Features Sales, Inventory, WMS, and Finance modules with a React frontend and Google Apps Script backend architecture.",
+  "requestFramePermissions": []
+}
